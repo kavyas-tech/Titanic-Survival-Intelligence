@@ -61,3 +61,8 @@ Kavya V
 
 ## Project Type
 InternCircle – Project 01 | Data Science & AI
+
+## Live Notebook
+
+
+[Open Project in Google Colab](https://colab.research.google.com/drive/1xCnIcMCEJQNoiqcQ1YgI61zzllGK8IWA?usp=sharing)
